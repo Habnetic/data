@@ -280,4 +280,46 @@ See [`LICENSE`](LICENSE) for repository-level licensing terms.
 
 ---
 
+
+
+## Phase 3 Research Publication and Dataset
+
+The frozen Phase 3 research results are archived on Zenodo.
+
+| Resource | Version | DOI | Licence |
+|---|---|---|---|
+| Research preprint | 1.2 | https://doi.org/10.5281/zenodo.24629543 | CC BY 4.0 |
+| Research dataset | 1.0 | https://doi.org/10.5281/zenodo.24629255 | ODbL 1.0 |
+
+Permanent links to the latest published versions:
+
+- Paper: https://doi.org/10.5281/zenodo.23110713
+- Dataset: https://doi.org/10.5281/zenodo.24629254
+
+The dataset contains selected posterior decision-stability summaries
+for 570,609 buildings across Rotterdam, Hamburg and
+Donostia-San Sebastian, distributed in CSV and Parquet formats.
+
+The archive includes source attribution, licensing documentation,
+a data dictionary, a manifest and checksums.
+
+The archive does not contain complete model inputs, original
+geographic databases or full MCMC traces.
+
+The repository-level MIT licence applies to Habnetic software
+and associated documentation. It does not override third-party
+data licences or the ODbL 1.0 licence of the separately published
+Phase 3 research database.
+
+Third-party data remain subject to their respective licences.
+Historical source-edition limitations are documented in the
+publication and dataset archive.
+
+The November 2026 manuscript revision corrects the interpretation
+of the historical ERA5-Land accumulated-precipitation proxy.
+The original computational implementation and numerical results
+remain unchanged.
+
+---
+
 © 2026 Habnetic — Open research for probabilistic decision-making under uncertainty.
